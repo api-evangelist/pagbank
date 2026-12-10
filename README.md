@@ -97,29 +97,42 @@ Everything profiled for PagBank is published on APIs.io rather than in this repo
 
 Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-#### Security (1)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [PagBank Agentic Access](https://apis.io/agentic-access/pagbank/pagbank-agentic-access/)
+
+#### Governance rules (1)
+
+Spectral rulesets for the provider's contracts.
+
+- [PagBank API Rules](https://apis.io/rules/pagbank/pagbank-rules/)
+
+#### Security (2)
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Pagbank Domain Security](https://apis.io/security/pagbank/pagbank-domain-security/)
+- [PagBank Authentication](https://apis.io/security/pagbank/pagbank-authentication/)
+- [PagBank Domain Security](https://apis.io/security/pagbank/pagbank-domain-security/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Pagbank Plans Pricing](https://apis.io/plans/pagbank/pagbank-plans-pricing/)
+- [PagBank Plans Pricing](https://apis.io/plans/pagbank/pagbank-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Pagbank Rate Limits](https://apis.io/rate-limits/pagbank/pagbank-rate-limits/)
+- [PagBank Rate Limits](https://apis.io/rate-limits/pagbank/pagbank-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Pagbank Finops](https://apis.io/finops/pagbank/pagbank-finops/)
+- [PagBank Finops](https://apis.io/finops/pagbank/pagbank-finops/)
 
 ## Where to find this API
 
@@ -135,18 +148,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 26.8** — thin · rubric 0.24.0 · scored 2026-10-17
+**Kin Score 29.3** — thin · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.4 |
-| Contract quality | 45.3 |
-| Contract governance | 0.0 |
-| Operational transparency | 21.1 |
-| Developer ergonomics | 26.2 |
-| Access clarity | 15.8 |
+| Contract quality | 54.7 |
+| Contract governance | 13.6 |
+| Operational transparency | 19.0 |
+| Developer ergonomics | 27.4 |
+| Access clarity | 12.8 |
 
-**Agent readiness 17.8** — agent-aware
+**Agent readiness 19.2** — agent-aware
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -169,8 +182,15 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Protected Resource Metadata | — |
 | Dynamic Client Registration | — |
 | Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 5.4** — Payments
+**Regulatory alignment 0.0** — Payments
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/pagbank/](https://apis.io/providers/pagbank/).
 
